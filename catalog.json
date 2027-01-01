@@ -2,7 +2,7 @@
  "circle": "actuarial_cat_underwriting",
  "name": "Actuarial & Catastrophe Underwriting Mall",
  "built_utc": "2027-01-01T11:35:19Z",
- "cabinets_total": 837,
+ "cabinets_total": 841,
  "skus": [
   [
    "DD-USFED-ENVRCRANPDES-EPAFRS-149",
@@ -70,6 +70,10 @@
   ],
   [
    "DD-GLOBAL-ENERGYGRIDCAPA-ENERG-149",
+   4
+  ],
+  [
+   "DD-GLOBAL-OILGASMIDSTREA-INC-149",
    4
   ]
  ],
@@ -9260,6 +9264,14 @@
    "skus_key": "DD-GLOBAL-ENERGYGRIDCAPA-ENERG-149",
    "skus_added": [
     "DD-GLOBAL-ENERGYGRIDCAPA-ENERG-149"
+   ]
+  },
+  {
+   "utc": "2027-01-01T16:19:26Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-GLOBAL-OILGASMIDSTREA-INC-149",
+   "skus_added": [
+    "DD-GLOBAL-OILGASMIDSTREA-INC-149"
    ]
   }
  ]
