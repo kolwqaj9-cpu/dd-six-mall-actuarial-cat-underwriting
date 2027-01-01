@@ -24,3 +24,9 @@
 - DD-USCA-CHEMICALSSEVES-149 (54 cabinets): https://determinationdata.com/checkout/mor?sku=DD-USCA-CHEMICALSSEVES-149&gate=certificate&src=mall_actuarial_cat_underwriting
 - DD-GB-FOODAGRIFACILI-149 (54 cabinets): https://determinationdata.com/checkout/mor?sku=DD-GB-FOODAGRIFACILI-149&gate=certificate&src=mall_actuarial_cat_underwriting
 - DD-USFED-FOODAGRIFACILI-149 (54 cabinets): https://determinationdata.com/checkout/mor?sku=DD-USFED-FOODAGRIFACILI-149&gate=certificate&src=mall_actuarial_cat_underwriting
+
+## Dual-Gear Increment 2027-01-01
+- DD-GLOBAL-ENERGYGRIDCAPA-LLC-149 (589 entities, op ORGANIZATIONAL_STATUTORY_INDEX_ENTRY): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-ENERGYGRIDCAPA-LLC-149&gate=certificate&src=mall_actuarial_cat_underwriting
+- New cabinets this increment: 4
+
+- DD-GLOBAL-ENERGYGRIDCAPA-ENERG-149 (718 entities, op ORGANIZATIONAL_STATUTORY_INDEX_ENTRY): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-ENERGYGRIDCAPA-ENERG-149&gate=certificate&src=mall_actuarial_cat_underwriting
