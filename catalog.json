@@ -75,6 +75,10 @@
   [
    "DD-GLOBAL-OILGASMIDSTREA-INC-149",
    4
+  ],
+  [
+   "DD-GLOBAL-ENERGYGRIDCAPA-LIMITED-149",
+   4
   ]
  ],
  "cabinets": [
@@ -9272,6 +9276,14 @@
    "skus_key": "DD-GLOBAL-OILGASMIDSTREA-INC-149",
    "skus_added": [
     "DD-GLOBAL-OILGASMIDSTREA-INC-149"
+   ]
+  },
+  {
+   "utc": "2027-01-01T16:39:17Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-GLOBAL-ENERGYGRIDCAPA-LIMITED-149",
+   "skus_added": [
+    "DD-GLOBAL-ENERGYGRIDCAPA-LIMITED-149"
    ]
   }
  ]
