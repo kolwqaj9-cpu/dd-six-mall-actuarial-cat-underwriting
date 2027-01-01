@@ -30,3 +30,5 @@
 - New cabinets this increment: 4
 
 - DD-GLOBAL-ENERGYGRIDCAPA-ENERG-149 (718 entities, op ORGANIZATIONAL_STATUTORY_INDEX_ENTRY): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-ENERGYGRIDCAPA-ENERG-149&gate=certificate&src=mall_actuarial_cat_underwriting
+
+- DD-GLOBAL-OILGASMIDSTREA-INC-149 (586 entities, op ORGANIZATIONAL_STATUTORY_INDEX_ENTRY): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-OILGASMIDSTREA-INC-149&gate=certificate&src=mall_actuarial_cat_underwriting
