@@ -67,6 +67,10 @@
   [
    "DD-GLOBAL-ENERGYGRIDCAPA-LLC-149",
    4
+  ],
+  [
+   "DD-GLOBAL-ENERGYGRIDCAPA-ENERG-149",
+   4
   ]
  ],
  "cabinets": [
@@ -9248,6 +9252,14 @@
    "skus_key": "DD-GLOBAL-ENERGYGRIDCAPA-LLC-149",
    "skus_added": [
     "DD-GLOBAL-ENERGYGRIDCAPA-LLC-149"
+   ]
+  },
+  {
+   "utc": "2027-01-01T16:14:20Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-GLOBAL-ENERGYGRIDCAPA-ENERG-149",
+   "skus_added": [
+    "DD-GLOBAL-ENERGYGRIDCAPA-ENERG-149"
    ]
   }
  ]
