@@ -1,0 +1,26 @@
+# Actuarial & Catastrophe Underwriting Mall - Determination Data Six-Factor Malls
+
+> Energy grid capacity, midstream oil and gas and utility ledgers for actuarial exposure and catastrophe modelling.
+
+- Cabinets: 833
+- Mapped SKUs: 15
+- Built: 2027-01-01T11:35:19Z
+- Catalog JSON: https://determinationdata.com/six-malls/actuarial_cat_underwriting/catalog.json
+- Sitemap: https://determinationdata.com/six-malls/actuarial_cat_underwriting/sitemap.xml
+
+## SKUs
+- DD-USFED-ENVRCRANPDES-EPAFRS-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-USFED-ENVRCRANPDES-EPAFRS-149&gate=certificate&src=mall_actuarial_cat_underwriting
+- DD-GLOBAL-MARITIMEPORT-MMSI-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-MARITIMEPORT-MMSI-149&gate=certificate&src=mall_actuarial_cat_underwriting
+- DD-GLOBAL-ENERGYGRIDCAPA-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-ENERGYGRIDCAPA-149&gate=certificate&src=mall_actuarial_cat_underwriting
+- DD-USFED-MARITIMEPORT-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-USFED-MARITIMEPORT-149&gate=certificate&src=mall_actuarial_cat_underwriting
+- DD-USFED-ENERGYGRIDCAPA-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-USFED-ENERGYGRIDCAPA-149&gate=certificate&src=mall_actuarial_cat_underwriting
+- DD-USFED-CONSTRUCTIONOS-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-USFED-CONSTRUCTIONOS-149&gate=certificate&src=mall_actuarial_cat_underwriting
+- DD-USFED-OILGASMIDSTREA-EPAFRS-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-USFED-OILGASMIDSTREA-EPAFRS-149&gate=certificate&src=mall_actuarial_cat_underwriting
+- DD-EU-OILGASMIDSTREA-SIRET-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-EU-OILGASMIDSTREA-SIRET-149&gate=certificate&src=mall_actuarial_cat_underwriting
+- DD-GB-WASTEPERMITENF-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-GB-WASTEPERMITENF-149&gate=certificate&src=mall_actuarial_cat_underwriting
+- DD-EU-CHEMICALSSEVES-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-EU-CHEMICALSSEVES-149&gate=certificate&src=mall_actuarial_cat_underwriting
+- DD-EU-WASTEPERMITENF-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-EU-WASTEPERMITENF-149&gate=certificate&src=mall_actuarial_cat_underwriting
+- DD-USFED-PHARMAFDAGMP-149 (55 cabinets): https://determinationdata.com/checkout/mor?sku=DD-USFED-PHARMAFDAGMP-149&gate=certificate&src=mall_actuarial_cat_underwriting
+- DD-USCA-CHEMICALSSEVES-149 (54 cabinets): https://determinationdata.com/checkout/mor?sku=DD-USCA-CHEMICALSSEVES-149&gate=certificate&src=mall_actuarial_cat_underwriting
+- DD-GB-FOODAGRIFACILI-149 (54 cabinets): https://determinationdata.com/checkout/mor?sku=DD-GB-FOODAGRIFACILI-149&gate=certificate&src=mall_actuarial_cat_underwriting
+- DD-USFED-FOODAGRIFACILI-149 (54 cabinets): https://determinationdata.com/checkout/mor?sku=DD-USFED-FOODAGRIFACILI-149&gate=certificate&src=mall_actuarial_cat_underwriting
