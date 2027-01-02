@@ -2,7 +2,7 @@
  "circle": "actuarial_cat_underwriting",
  "name": "Actuarial & Catastrophe Underwriting Mall",
  "built_utc": "2027-01-01T11:35:19Z",
- "cabinets_total": 857,
+ "cabinets_total": 861,
  "skus": [
   [
    "DD-USFED-ENVRCRANPDES-EPAFRS-149",
@@ -94,6 +94,10 @@
   ],
   [
    "DD-USMD-ENERGYGRIDCAPA-INV-149",
+   4
+  ],
+  [
+   "DD-USFED-WATERUTILITIES-INV-149",
    4
   ]
  ],
@@ -9332,6 +9336,14 @@
    "skus_key": "DD-USMD-ENERGYGRIDCAPA-INV-149",
    "skus_added": [
     "DD-USMD-ENERGYGRIDCAPA-INV-149"
+   ]
+  },
+  {
+   "utc": "2027-01-02T05:22:55Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-USFED-WATERUTILITIES-INV-149",
+   "skus_added": [
+    "DD-USFED-WATERUTILITIES-INV-149"
    ]
   }
  ]
