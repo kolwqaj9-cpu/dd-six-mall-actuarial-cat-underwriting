@@ -44,3 +44,5 @@
 - DD-USMD-ENERGYGRIDCAPA-INV-149 (565 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USMD-ENERGYGRIDCAPA-INV-149&gate=certificate&src=dg2_actuarial_cat_underwriting_INV&cid=6D%7CEU%7Cenergy_grid_capacity%7Cformal_z3_highs%7COED%7Cclo_legal%7Cactuarial_cat_underwriting
 
 - DD-USFED-WATERUTILITIES-INV-149 (1404 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USFED-WATERUTILITIES-INV-149&gate=certificate&src=dg2_actuarial_cat_underwriting_INV&cid=6D%7CUS_FED%7Cwater_utilities%7Cformal_z3_highs%7COED%7Cclo_legal%7Cactuarial_cat_underwriting%7CD7%3DBID_
+
+- DD-USFED-ENERGYGRIDCAPA-INV-149 (256 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USFED-ENERGYGRIDCAPA-INV-149&gate=certificate&src=dg2_actuarial_cat_underwriting_INV&cid=6D%7CUS_FED%7Cenergy_grid_capacity%7Cformal_z3_highs%7COED%7Cclo_legal%7Cactuarial_cat_underwriting%7CD7%3DBID_
