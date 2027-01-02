@@ -40,3 +40,5 @@
 - DD-USPA-OILGASMIDSTREA-REC-149 (1619 entities, op CROSS_REGISTER_KEY_RECONCILIATION): https://determinationdata.com/checkout/mor?sku=DD-USPA-OILGASMIDSTREA-REC-149&gate=certificate&src=mall_actuarial_cat_underwriting
 
 - DD-USFED-ENERGYGRIDCAPA-REC-149 (22462 entities, op CROSS_REGISTER_KEY_RECONCILIATION): https://determinationdata.com/checkout/mor?sku=DD-USFED-ENERGYGRIDCAPA-REC-149&gate=certificate&src=mall_actuarial_cat_underwriting
+
+- DD-USMD-ENERGYGRIDCAPA-INV-149 (565 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USMD-ENERGYGRIDCAPA-INV-149&gate=certificate&src=dg2_actuarial_cat_underwriting_INV&cid=6D%7CEU%7Cenergy_grid_capacity%7Cformal_z3_highs%7COED%7Cclo_legal%7Cactuarial_cat_underwriting
